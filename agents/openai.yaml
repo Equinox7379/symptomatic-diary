@@ -1,0 +1,4 @@
+interface:
+  display_name: "症候日记"
+  short_description: "以症候阅读追问日记的裂缝、回避、自我修饰与问题结构"
+  default_prompt: "使用 $symptomatic-diary 阅读这篇日记，从局部裂缝逐步检验它反复在回答什么问题。"
